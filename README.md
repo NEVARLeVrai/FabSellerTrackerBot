@@ -118,10 +118,10 @@ _(Or manually: `python run.py`)_
 > To use the auto-publish feature, your notification channels must be **Announcement Channels** (News type). Discord limits publishing to 10 messages per hour.
 
 The bot detects product updates based on 4 criteria (in order of priority):
-1. **Last Update Date** — When the product's update date changes
-2. **Changelog** — When new changelog entries are added
-3. **UE Versions** — When supported Unreal Engine versions change
-4. **Price** — When the product price changes
+1. **Last Update Date** · When the product's update date changes
+2. **Changelog** · When new changelog entries are added
+3. **UE Versions** · When supported Unreal Engine versions change
+4. **Price** · When the product price changes
 
 ## 📜 License
 
